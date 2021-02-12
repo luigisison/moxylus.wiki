@@ -42,20 +42,27 @@ arch -x86_64 brew install freetype jpeg libpng libtiff webp xz
 git clone https://github.com/odoo/odoo.git
 ```
 
-
-Install Odoo dependencies
+* Install Odoo dependencies
+```
 cd odoo
 sudo pip3 install setuptools wheel
 sudo -H pip3 install -r requirements.txt
+```
 
-Run Odoo server
+* Run Odoo server
+```
 cd odoo
-python odoo-bin —addons-path=addons -d FHIR-DEV
+python odoo-bin —addons-path=addons -d FHIR-DEV 
 ./odoo-bin
+```
 
-In browser, display Odoo UI
+* In browser, display Odoo UI
+```
 127.0.0.1:8069/web/database/selector
+```
 
-Maintenance
+* Maintenance
+```
 brew update
 brew doctor
+```
